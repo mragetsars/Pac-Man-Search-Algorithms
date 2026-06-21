@@ -1,0 +1,19 @@
+Map,Heuristic,Weight,Time,Numof Moves,Result
+map1,mst,1.0,0.00,12,Success
+map1,mst,2.0,0.00,12,Success
+map1,mst,5.0,0.00,12,Success
+map1,nearest,1.0,0.01,12,Success
+map1,nearest,2.0,0.01,12,Success
+map1,nearest,5.0,0.02,12,Success
+map2,mst,1.0,0.00,2,Success
+map2,mst,2.0,0.00,2,Success
+map2,mst,5.0,0.00,2,Success
+map2,nearest,1.0,0.00,2,Success
+map2,nearest,2.0,0.00,2,Success
+map2,nearest,5.0,0.00,2,Success
+map3,mst,1.0,0.05,38,Success
+map3,mst,2.0,0.03,38,Success
+map3,mst,5.0,0.03,38,Success
+map3,nearest,1.0,0.07,38,Success
+map3,nearest,2.0,0.06,38,Success
+map3,nearest,5.0,0.07,38,Success
